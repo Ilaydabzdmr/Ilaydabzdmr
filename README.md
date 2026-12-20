@@ -79,9 +79,4 @@ An Arduino measures distance; a Raspberry Pi turns approach speed into spike tra
 
 ## Collaboration
 
-I enjoy work where hardware, people and software meet: firmware that has to be safe, tools that teams use together, and games played with friends.
-
-* **Open to:** internships and projects in embedded systems, realtime collaborative web apps and multiplayer game development.
-* **Open source:** issues, ideas and pull requests on [openpano](https://github.com/Ilaydabzdmr/openpano) are welcome.
-* **Community:** happy to give a workshop or mentor students through GDG on Campus IKCU.
-* **Reach me:** bzdmrilayda@gmail.com
+I am interested in collaborating on embedded systems, realtime collaborative software, multiplayer game development and open-source tools.
