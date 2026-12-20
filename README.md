@@ -76,3 +76,12 @@ An Arduino measures distance; a Raspberry Pi turns approach speed into spike tra
 * **Web and realtime:** React, Node.js, Express, WebSocket, Yjs, Cloudflare Workers and Durable Objects, Supabase, MySQL
 * **Games and 3D:** Unity (multiplayer), Unreal Engine 5 (Nanite, Lumen, Blueprints), Blender
 * **AI and data:** scikit-learn, OpenCV, Brian2, RAG, LLM APIs, Selenium, BeautifulSoup
+
+## Collaboration
+
+I enjoy work where hardware, people and software meet: firmware that has to be safe, tools that teams use together, and games played with friends.
+
+* **Open to:** internships and projects in embedded systems, realtime collaborative web apps and multiplayer game development.
+* **Open source:** issues, ideas and pull requests on [openpano](https://github.com/Ilaydabzdmr/openpano) are welcome.
+* **Community:** happy to give a workshop or mentor students through GDG on Campus IKCU.
+* **Reach me:** bzdmrilayda@gmail.com
