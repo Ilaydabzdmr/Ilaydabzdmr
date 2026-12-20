@@ -10,7 +10,6 @@ I study Computer Engineering at İzmir Katip Çelebi University and lead the tec
 
 ### [openpano](https://github.com/Ilaydabzdmr/openpano): version control for everything, on a realtime board
 
-<a href="https://github.com/Ilaydabzdmr/openpano"><img src="https://raw.githubusercontent.com/Ilaydabzdmr/openpano/main/docs/images/board.png" width="720" alt="An openpano board with notes, a checklist, a table, colour swatches and a column"></a>
 
 A canvas where notes, tables, images, documents, files and code get Git-style history: commits, diffs, branches, three-way merges with a per-field conflict screen, and proposals that are reviewed before they reach main. I designed and built it end to end.
 
