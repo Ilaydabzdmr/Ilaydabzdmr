@@ -4,7 +4,14 @@
 
 I study Computer Engineering at İzmir Katip Çelebi University and lead the technical side of GDG on Campus IKCU. I like work that sits close to the hardware or close to the user: firmware that has to stay safe when a sensor lies, and collaborative tools that have to stay correct when two people edit the same thing at once.
 
-[LinkedIn](https://www.linkedin.com/in/ilaydabozdemir/) · [openpano](https://github.com/Ilaydabzdmr/openpano) · [Live demo](https://app.openpano.workers.dev) · İzmir, Türkiye
+📫 bzdmrilayda@gmail.com · 🌐 [openpano live](https://app.openpano.workers.dev)
+
+## What I work on
+
+* **openpano:** a realtime board where every card has Git-style history, branches and reviewed proposals. Open source, built end to end on Cloudflare Workers and Durable Objects.
+* **Chit Chit:** a co-op multiplayer game I'm developing in Unity, headed for a Steam release.
+* **GDG on Campus IKCU:** as Tech Lead I review pull requests for the chapter website and lead our multiplayer Unity game, where members pick up weekly tasks and ship them as pull requests.
+* **Embedded systems:** firmware and telemetry for race cars and smart locks, from CAN bus frames to safety logic on PIC and STM32.
 
 ## Selected work
 
@@ -26,23 +33,11 @@ For the International Efficiency Challenge at Teknofest 2024 (TeamEfe), I built 
 
 `Embedded C` `Arduino` `CAN` `LoRa` `C#` `WinForms`
 
-### [PitWall](https://github.com/Ilaydabzdmr/pitwall): a Formula 1 platform with a playable race
-
-Live 2026 season data, race predictions with leaderboards, and a top-down 2D racing game on real circuits where each driver's stats change the car's physics.
-
-`React` `Node.js` `Express` `MySQL`
-
 ### [Emotion-aware robot](https://github.com/Ilaydabzdmr/emotion-aware-snn-robot): a spiking neural network that reads intent
 
 An Arduino measures distance; a Raspberry Pi turns approach speed into spike trains, and a spiking neural network built with Brian2 decides whether the approach is gentle or aggressive and picks the robot's reaction.
 
 `Python` `Brian2` `Raspberry Pi` `Arduino`
-
-### Operating systems in C
-
-[gpu-dining](https://github.com/Ilaydabzdmr/gpu-dining): dining philosophers with pthreads and semaphores and four deadlock-prevention strategies compared side by side. [OP_Proje](https://github.com/Ilaydabzdmr/OP_Proje): multithreaded log streaming over named pipes versus POSIX shared memory.
-
-`C` `pthreads` `semaphores` `POSIX IPC`
 
 ## Experience
 
@@ -66,6 +61,10 @@ An Arduino measures distance; a Raspberry Pi turns approach speed into spike tra
 * Built gameplay mechanics and level layouts in Unreal Engine 5, prototyping in Blueprints.
 * Optimized scenes with Nanite, LODs and Lumen lighting.
 
+**Software Team Member · Team Efe** · Oct 2023 to Jul 2024
+* Built a C# Windows desktop app that shows the electric race car's telemetry live, for the Efficiency Challenge at Teknofest 2024.
+* Parsed CAN-bus messages from the car's subsystems and designed views for diagnostics and system health.
+
 ## Education
 
 **B.Sc. Computer Engineering · İzmir Katip Çelebi University**
@@ -75,9 +74,5 @@ An Arduino measures distance; a Raspberry Pi turns approach speed into spike tra
 * **Languages:** C, Embedded C, C++, C#, Java, Python, TypeScript, JavaScript, Go, SQL
 * **Embedded:** STM32, PIC, Arduino, Raspberry Pi, CAN bus, LoRa, UART
 * **Web and realtime:** React, Node.js, Express, WebSocket, Yjs, Cloudflare Workers and Durable Objects, Supabase, MySQL
-* **Games and 3D:** Unreal Engine 5 (Nanite, Lumen, Blueprints), Blender
+* **Games and 3D:** Unity (multiplayer), Unreal Engine 5 (Nanite, Lumen, Blueprints), Blender
 * **AI and data:** scikit-learn, OpenCV, Brian2, RAG, LLM APIs, Selenium, BeautifulSoup
-
-## Collaboration
-
-I am open to work on embedded systems, realtime collaborative software and open-source tools. Issues and pull requests on [openpano](https://github.com/Ilaydabzdmr/openpano) are welcome.
