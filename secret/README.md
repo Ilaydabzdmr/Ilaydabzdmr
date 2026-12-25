@@ -1,6 +1,6 @@
 # You found the hidden page
 
-Nobody told you to click a banner. Respect.
+You clicked a banner with no label. That is the right instinct.
 
 ```
 [boot] sensors .......... 3 of 3 agree
@@ -10,6 +10,6 @@ Nobody told you to click a banner. Respect.
 ```
 
 There are more like this. Look at the page source, open the folded sections,
-and mind the small green light at the very bottom.
+and mind the small light at the very bottom.
 
 [Back to the profile](https://github.com/Ilaydabzdmr)
