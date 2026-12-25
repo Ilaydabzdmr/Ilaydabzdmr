@@ -1,16 +1,3 @@
-<!--
-  Source readers get a note: the banner is clickable, and there is a small
-  light at the bottom of the page. Everything here is plain SVG, no scripts.
--->
-<p align="center">
-  <a href="secret/README.md">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-      <img alt="Embedded systems, realtime web, game development" src="assets/banner-light.svg" width="880">
-    </picture>
-  </a>
-</p>
-
 # İlayda Gül Bozdemir
 
 **Software engineer: embedded systems, realtime web and game development.**
@@ -25,8 +12,6 @@ I study Computer Engineering at İzmir Katip Çelebi University and lead the tec
 * **Chit Chit:** a co-op multiplayer game I'm developing in Unity, headed for a Steam release.
 * **GDG on Campus IKCU:** as Tech Lead I review pull requests for the chapter website and lead our multiplayer Unity game, where members pick up weekly tasks and ship them as pull requests.
 * **Embedded systems:** firmware and telemetry for race cars and smart locks, from CAN bus frames to safety logic on PIC and STM32.
-
-<p align="center"><img src="assets/divider.svg" width="880" alt="" title="Idle bus traffic."></p>
 
 ## Selected work
 
@@ -53,8 +38,6 @@ For the International Efficiency Challenge at Teknofest 2024 (TeamEfe), I built 
 An Arduino measures distance; a Raspberry Pi turns approach speed into spike trains, and a spiking neural network built with Brian2 decides whether the approach is gentle or aggressive and picks the robot's reaction.
 
 `Python` `Brian2` `Raspberry Pi` `Arduino`
-
-<p align="center"><img src="assets/divider.svg" width="880" alt="" title="Idle bus traffic."></p>
 
 ## Experience
 
@@ -86,8 +69,6 @@ An Arduino measures distance; a Raspberry Pi turns approach speed into spike tra
 
 **B.Sc. Computer Engineering · İzmir Katip Çelebi University**
 
-<p align="center"><img src="assets/divider.svg" width="880" alt="" title="Idle bus traffic."></p>
-
 ## Engineering focus
 
 * **Languages:** C, Embedded C, C++, C#, Java, Python, TypeScript, JavaScript, Go, SQL
@@ -100,26 +81,12 @@ An Arduino measures distance; a Raspberry Pi turns approach speed into spike tra
 
 I am interested in collaborating on embedded systems, realtime collaborative software, multiplayer game development and open-source tools.
 
-<p align="center"><img src="assets/divider.svg" width="880" alt="" title="Idle bus traffic."></p>
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ilaydabzdmr/Ilaydabzdmr/output/snake-dark.svg">
-    <img alt="Contribution graph with a snake eating the commits" title="It only eats what I committed." src="https://raw.githubusercontent.com/Ilaydabzdmr/Ilaydabzdmr/output/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://profile-game.openpano.workers.dev/?theme=dark">
+    <img alt="Contribution graph with a snake or a Pac-Man eating the commits" title="It only eats what I committed." src="https://profile-game.openpano.workers.dev/?theme=light">
   </picture>
 </p>
-
-<details>
-<summary><sub>Second round</sub></summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ilaydabzdmr/Ilaydabzdmr/output/pacman-contribution-graph-dark.svg">
-    <img alt="Contribution graph with a Pac-Man eating the commits" title="Same graph, different appetite." src="https://raw.githubusercontent.com/Ilaydabzdmr/Ilaydabzdmr/output/pacman-contribution-graph.svg">
-  </picture>
-</p>
-
-</details>
 
 <details>
 <summary><sub>Changelog</sub></summary>
@@ -129,5 +96,3 @@ I am interested in collaborating on embedded systems, realtime collaborative sof
 * This section: nothing to report, which is the goal.
 
 </details>
-
-<p align="center"><a href="secret/led.md"><img src="assets/led.svg" width="12" height="12" alt="" title="heartbeat"></a></p>
