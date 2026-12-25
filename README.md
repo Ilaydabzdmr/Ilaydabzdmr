@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Ilaydabzdmr">
+    <img alt="Embedded systems, realtime web, game development" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=2563EB&center=true&vCenter=true&width=640&lines=Embedded+systems;Realtime+collaborative+web;Multiplayer+game+development;Firmware+that+stays+safe+when+a+sensor+lies" />
+  </a>
+</p>
+
 # İlayda Gül Bozdemir
 
 **Software engineer: embedded systems, realtime web and game development.**
@@ -80,3 +86,13 @@ An Arduino measures distance; a Raspberry Pi turns approach speed into spike tra
 ## Collaboration
 
 I am interested in collaborating on embedded systems, realtime collaborative software, multiplayer game development and open-source tools.
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ilaydabzdmr/Ilaydabzdmr/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ilaydabzdmr/Ilaydabzdmr/output/snake.svg" />
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/Ilaydabzdmr/Ilaydabzdmr/output/snake.svg" />
+  </picture>
+</p>
